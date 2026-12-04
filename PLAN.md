@@ -72,7 +72,7 @@ A beauty advisor site for L'Oréal group drugstore brands. Visitors browse and s
 - Follow `~/projects/webdevhandbook/bestPractices.md` for web code.
 - Never write IPs, keys, passwords, tokens, login links or the desktop's full Tailscale name into code, commits or chats. Use placeholders.
 - Never read the xenDB `qwen/` folder.
-- Commit after each working step (tests, lint and typecheck passing) and land on main through a pull request with auto merge, never a push to main (root `AGENTS.md` rule 5).
+- Commit after each working step (tests, lint and typecheck passing) on your own branch, and land the finished task on main through one pull request with auto merge, never a push to main (root `AGENTS.md` rule 5, J40).
 - When work is done, push this repo, then update this project's xenDB `context/projects/loreal-project.md`, rebuild `dist/context.md` and push xenDB.
 - Then sync impact to XenJects: update `projects/<slug>/`, `timeline.md` and `skills.md` with only results Jake's work caused, and push XenJects. Skip it if nothing new is worth recording.
 - No timers or scheduled jobs. Automation runs when an app opens or closes, or when Jake signs in.

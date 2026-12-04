@@ -10,7 +10,7 @@ You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor. Before s
 
 - Stay inside PLAN.md's scope. Anything under "Out" or "Open questions" goes back to Jake instead of being built.
 - When a phase step is finished, add a line to NEXT.md's Log. When a decision is made, add it to PLAN.md's Decisions.
-- Commit after each working step (tests, lint and typecheck passing) and land on main through a pull request with auto merge, never a push to main (root `AGENTS.md` rule 5).
+- Commit after each working step (tests, lint and typecheck passing) on your own branch, and land the finished task on main through one pull request with auto merge, never a push to main (root `AGENTS.md` rule 5, J40).
 - Clone and pull over HTTPS with the GitHub CLI (`gh auth login` once, then `gh repo clone Xenzoro/<repo>`), not SSH.
 - Before each commit, use the `reviewer` subagent and fix anything under "Must fix".
 - When a work session or phase is done, push this repo first, then sync xenDB: pull it (`/mnt/e/xenLLM/xenDB` on the PC, `~/Documents/xenAI/xenDB` on the Mac), update `context/projects/loreal-project.md` with anything durable that changed (stack, hosting, status, scope), run `scripts/build_context.sh`, and push xenDB to main. Only facts go there; code, plans and logs stay here.
