@@ -2,7 +2,7 @@
 
 Each rule is one line; its full text and reasons are in `XenDB/context/why.md`, section loreal-Project AGENTS.md. Read
 first, in order: `PLAN.md` (what this is, features, scope, rules, decisions), `NEXT.md` (the current phase and its hand
-back), then the handbook, `~/projects/webdevhandbook/bestPractices.md`, only the section you need (`xen-find <words>`).
+back), then the handbook, `~/projects/webdevhandbook/bestPractices.md`, only the section you need (`rules find <words>`).
 You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor.
 
 ## How to work
