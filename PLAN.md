@@ -69,7 +69,7 @@ A beauty advisor site for L'Oréal group drugstore brands. Visitors browse and s
 
 ## Rules
 
-- Follow `~/projects/webdevhandbook/bestPractices.md` for web code.
+- Follow `~/projects/XenDB/CONTRIBUTING.md`.
 - Never write IPs, keys, passwords, tokens, login links or the desktop's full Tailscale name into code, commits or chats. Use placeholders.
 - Never read the xenDB `qwen/` folder.
 - Commit after each working step (tests, lint and typecheck passing) on your own branch, and land the finished task on main through one pull request with auto merge, never a push to main (root `AGENTS.md` rule 5, J40).
