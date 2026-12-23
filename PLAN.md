@@ -11,7 +11,7 @@ A beauty advisor site for L'Oréal group drugstore brands. Visitors browse and s
 - Real, current products with a photo, name, short description, price and a link to buy.
 - Lori gives smart, safe routines: she searches the catalog herself, checks ingredient conflicts, explains every pick, and never invents a product.
 - Keys stay on the server, costs stay predictable, and nobody can use the Worker as a free OpenAI proxy.
-- Fast and accessible: handbook targets (Lighthouse 90+ performance, 95+ for the rest).
+- Fast and accessible: targets in `XenSite/docs/lighthouse.md` (Lighthouse 90+ performance, 95+ for the rest).
 
 ## Scope
 
@@ -53,7 +53,7 @@ A beauty advisor site for L'Oréal group drugstore brands. Visitors browse and s
 | Routine view | AM and PM columns in order with product cards; total cost with a cheaper swap if over budget; share link (product IDs in the URL); copy as text and a clean print layout | planned |
 | Hardened fallback | The old `loreal-worker` is redeployed in a locked down basic mode (server side prompt, no client `system` messages, CORS limited, message and history caps, same rate limits); the site falls back to it for plain chat if `lori-api` fails | planned |
 | Usage stats | Worker counts chats per day, quiz runs, Channel3 credits and OpenAI tokens in KV; `/stats` needs a secret token | planned |
-| Quality pass | Lighthouse before and after logged in the handbook; keyboard and screen reader checks on every new part; Vercel Web Analytics on | planned |
+| Quality pass | Lighthouse before and after logged in `XenSite/docs/nextjsMigration.md`; keyboard and screen reader checks on every new part; Vercel Web Analytics on | planned |
 
 ## Architecture and stack
 

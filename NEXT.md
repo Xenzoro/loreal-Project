@@ -52,7 +52,7 @@ Full walkthrough: `docs/secrets-setup.md`.
 - **Phase 2, products:** cards, popular tabs (built into the HTML at build time from `/popular`), search with filters and sort, details drawer, Your Routine panel with product snapshots.
 - **Phase 3, quiz:** the adaptive quiz box and its handoff to the chat.
 - **Phase 4, chat and routine:** streaming chat with cards, suggested replies, Remember me and Start over, the routine view (AM and PM, total cost and cheaper swaps, share link, copy and print), then switch the site to `lori-api`.
-- **Phase 5, finish:** accessibility pass, Lighthouse after scores in the handbook, Vercel Web Analytics, README, xenDB and XenJects sync.
+- **Phase 5, finish:** accessibility pass, Lighthouse after scores in `XenSite/docs/nextjsMigration.md`, Vercel Web Analytics, README, xenDB and XenJects sync.
 
 ## Log
 
