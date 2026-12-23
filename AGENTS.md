@@ -8,7 +8,7 @@ You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor.
 ## How to work
 
 - Stay inside PLAN.md's scope ("Out" and "Open questions" go back to Jake); log steps in NEXT.md, decisions in PLAN.md.
-- Commit after each working step (tests, lint, typecheck passing) on your own branch; land the task through one pull request with auto merge, never a push to main (root `AGENTS.md` R47).
+- Commit after each working step (tests, lint, typecheck passing) on your own branch; land the task with `branch land`, never a push to main.
 - Clone and pull over HTTPS (`gh auth login` once, then `gh repo clone Xenzoro/<repo>`), never SSH.
 - Before each commit use the `reviewer` subagent and fix "Must fix".
 - When a session or phase is done, follow the handbook's Agents section and hand back with `xen-handback`; durable facts only (stack, hosting, status, scope) go in `XenDB/context/projects/loreal_project.md`, landed with `branch land`.
