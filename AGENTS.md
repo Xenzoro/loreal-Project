@@ -2,7 +2,7 @@
 
 Each rule is one line; its full text and reasons are in `XenDB/context/why.md`, section loreal-Project AGENTS.md. Read
 first, in order: `PLAN.md` (what this is, features, scope, rules, decisions), `NEXT.md` (the current phase and its hand
-back), then the handbook, `~/projects/webdevhandbook/bestPractices.md`, only the section you need (`rules find <words>`).
+back), then `~/projects/XenDB/CONTRIBUTING.md`, only the page you need (`rules find <words>`).
 You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor.
 
 ## How to work
@@ -10,8 +10,8 @@ You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor.
 - Stay inside PLAN.md's scope ("Out" and "Open questions" go back to Jake); log steps in NEXT.md, decisions in PLAN.md.
 - Commit after each working step (tests, lint, typecheck passing) on your own branch; land the task with `branch land`, never a push to main.
 - Clone and pull over HTTPS (`gh auth login` once, then `gh repo clone Xenzoro/<repo>`), never SSH.
-- Before each commit use the `reviewer` subagent and fix "Must fix".
-- When a session or phase is done, follow the handbook's Agents section and hand back with `xen-handback`; durable facts only (stack, hosting, status, scope) go in `XenDB/context/projects/loreal_project.md`, landed with `branch land`.
+- Before each commit use the `reviewer` subagent and fix what blocks.
+- When a session or phase is done, hand back as `XenDB/docs/system/xen-handback.md` says; durable facts only (stack, hosting, status, scope) go in `XenDB/context/projects/loreal_project.md`, landed with `branch land`.
 - Then sync impact to XenJects: in XenMain's `XenJects/` folder, update `projects/<slug>/` with only results Jake's work caused, copy `portfolio.json` to `manifest.json` if there is one, add milestones to `timeline.md` and tools to `skills.md`, landed with `branch land`; unknown numbers are `TODO(Jake): number`, work projects are sanitized first; if nothing is worth recording, say so and skip the commit.
 - A step that shows a secret, IP, login link or the desktop's full Tailscale name: warn Jake clearly and keep going.
 - Give Ubuntu (WSL) commands by default; PowerShell only for Windows only steps.
