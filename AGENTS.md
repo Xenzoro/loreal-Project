@@ -1,6 +1,6 @@
 # loreal-Project: context for AI agents
 
-Each rule is one line; its full text and reasons are in `XenDB/context/why.md`, section loreal-Project AGENTS.md. Read
+Read
 first, in order: `PLAN.md` (what this is, features, scope, rules, decisions), `NEXT.md` (the current phase and its hand
 back), then `~/projects/XenDB/CONTRIBUTING.md`, only the page you need (`rules find <words>`).
 You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor.
