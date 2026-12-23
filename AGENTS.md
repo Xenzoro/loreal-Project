@@ -12,7 +12,7 @@ You are helping Jake (GitHub: Xenzoro) with the L'Oréal Smart Advisor.
 - Clone and pull over HTTPS (`gh auth login` once, then `gh repo clone Xenzoro/<repo>`), never SSH.
 - Before each commit use the `reviewer` subagent and fix "Must fix".
 - When a session or phase is done, follow the handbook's Agents section and hand back with `xen-handback`; durable facts only (stack, hosting, status, scope) go in `XenDB/context/projects/loreal_project.md`, landed with `branch land`.
-- Then sync impact to XenJects: in XenMain's `XenJects/` folder, update `projects/<slug>/` with only results Jake's work caused, copy `portfolio.json` to `manifest.json` if there is one, add milestones to `timeline.md` and tools to `skills.md`, landed with `xen-land`; unknown numbers are `TODO(Jake): number`, work projects are sanitized first; if nothing is worth recording, say so and skip the commit.
+- Then sync impact to XenJects: in XenMain's `XenJects/` folder, update `projects/<slug>/` with only results Jake's work caused, copy `portfolio.json` to `manifest.json` if there is one, add milestones to `timeline.md` and tools to `skills.md`, landed with `branch land`; unknown numbers are `TODO(Jake): number`, work projects are sanitized first; if nothing is worth recording, say so and skip the commit.
 - A step that shows a secret, IP, login link or the desktop's full Tailscale name: warn Jake clearly and keep going.
 - Give Ubuntu (WSL) commands by default; PowerShell only for Windows only steps.
 - No timers: automation runs when an app opens or closes, or when Jake signs in; never scheduled jobs.
